@@ -6,7 +6,7 @@ All paths below are relative to [results/](results/).
 
 | Paper | Data |
 | --- | --- |
-| Table 1 and Appendix C | `unified/example-0/` (A) and `unified/example-1/` (B). Each contains a SQLite snapshot and its query keys. |
+| Table 1 | `unified/example-0/` (A) and `unified/example-1/` (B). Each contains a SQLite snapshot and its query keys. |
 | Tables 3–5 | `outcome/`, `signedcost/`, `signedbudget/`, `hybrid8/`, `unified/` and `review/` |
 | Tables 6–7 and Figure 3 | `controlled-main/` contains the ten scheduling rounds, including 160 monitored tasks. |
 | Table 8 | `sql-control/`, `hostvar/barrier.csv` and `pool-host/` |
