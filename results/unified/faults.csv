@@ -1,0 +1,4 @@
+mode,frames,ring,queue,questions,correct,missing_classes,reported_missing,complete,complete_ok,partial,partial_ok,hidden,hidden_ok,absent,absent_ok,affected,affected_correct,protected,protected_ok,post,post_yes,post_correct,affected_post,affected_post_correct,pair_clean,pair_missing,unknown,post_unknown,wrong
+count,36,12342,144,11520,11280,246,150,588,588,126,78,120,72,10686,10542,3000,2760,2400,2400,330,30,282,102,54,24,24,240,48,0
+ordinal,36,12342,144,11520,11280,246,150,588,588,126,78,120,72,10686,10542,3000,2760,2400,2400,330,30,330,102,102,24,24,240,0,0
+packed,36,12342,144,11520,11160,246,144,588,588,126,72,120,72,10686,10428,3000,2640,2400,2304,330,30,324,102,96,24,24,360,6,0

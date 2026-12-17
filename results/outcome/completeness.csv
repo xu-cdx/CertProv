@@ -1,0 +1,7 @@
+arm,queries,no_positive,intact_positive,partial,hidden,omissions,bytes
+cross,1248,858,390,0,0,0,0
+full,1248,864,384,0,0,0,0
+plain,1248,864,384,0,0,0,0
+queue,1248,864,288,0,96,3072,24576
+ring,1248,864,0,103,281,8987,56801
+rollback,1248,864,288,0,96,3072,24576
